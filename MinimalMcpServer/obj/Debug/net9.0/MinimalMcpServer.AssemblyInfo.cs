@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MinimalMcpServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59fb5595b5fe93e80f26c574928236185114fe23")]
 [assembly: System.Reflection.AssemblyProductAttribute("MinimalMcpServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MinimalMcpServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

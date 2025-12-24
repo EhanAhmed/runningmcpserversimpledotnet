@@ -1,0 +1,17 @@
+
+{
+  "mcpServers": {
+    "minimal-dotnet": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "C:\\Users\\Ehan.Ahmed\\Desktop\\Dotnetmcp\\MinimalMcpServer\\MinimalMcpServer.csproj"
+      ],
+      "env": {
+        "DOTNET_NOLOGO": "1",
+        "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+      }
+    }
+  }
+}
